@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCasa | Inicio</title>
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+<header>
+  <div class="container header-wrap">
+    <a class="logo" href="Home.html">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+        <path d="M10 30 32 12l22 18"></path>
+        <path d="M18 27v24h28V27"></path>
+        <path d="M27 51V36h10v15"></path>
+      </svg>
+      <span>NovaCasa</span>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a class="active" href="Home.html">Inicio</a></li>
+        <li><a href="compra.html">Comprar</a></li>
+        <li><a href="venta.html">Vender</a></li>
+        <li><a href="zonas.html">Zonas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero-page">
+    <div class="container">
+      <div class="hero-box hero-home">
+        <div class="hero-content">
+          <span class="eyebrow">Tu próxima vivienda empieza aquí</span>
+          <h1>Encuentra casas y pisos con una búsqueda clara, rápida y profesional.</h1>
+          <p>
+            Explora viviendas en distintas zonas, compara opciones y descubre inmuebles
+            pensados para comprar, invertir o encontrar tu nuevo hogar.
+          </p>
+
+          <div class="btn-group">
+            <a class="btn" href="compra.html">Ver propiedades</a>
+            <a class="btn btn-secondary" href="contacto.html">Contactar ahora</a>
+          </div>
+
+          <form class="search-box">
+            <div>
+              <label for="operacion">Operación</label>
+              <select id="operacion">
+                <option>Comprar</option>
+                <option>Invertir</option>
+                <option>Obra nueva</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="zona">Zona</label>
+              <input id="zona" type="text" placeholder="Madrid, Valencia, Málaga...">
+            </div>
+
+            <div>
+              <label for="tipo">Tipo</label>
+              <select id="tipo">
+                <option>Piso</option>
+                <option>Casa</option>
+                <option>Chalet</option>
+                <option>Ático</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="presupuesto">Presupuesto</label>
+              <input id="presupuesto" type="text" placeholder="Hasta 1.000.000 €">
+            </div>
+
+            <button class="btn btn-search" type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="stats">
+        <article class="stat">
+          <strong>250+</strong>
+          <p>Propiedades activas</p>
+        </article>
+        <article class="stat">
+          <strong>12</strong>
+          <p>Zonas destacadas</p>
+        </article>
+        <article class="stat">
+          <strong>95%</strong>
+          <p>Operaciones hasta firma</p>
+        </article>
+        <article class="stat">
+          <strong>48 h</strong>
+          <p>Media para visitas</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="categorias-preview">
+    <div class="container">
+      <div class="intro">
+        <h2>Categorías de viviendas</h2>
+        <p>Selecciona el tipo de propiedad que buscas</p>
+      </div>
+
+      <div class="categorias-grid">
+        <a class="categoria-card" href="Pisos.html">
+          <div class="categoria-img">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80" alt="Pisos">
+          </div>
+          <div class="categoria-body">
+            <h3>Pisos</h3>
+            <p>12 propiedades disponibles</p>
+          </div>
+        </a>
+
+        <a class="categoria-card" href="Chalets.html">
+          <div class="categoria-img">
+            <img src="https://st.hzcdn.com/simgs/23f17995077147ca_14-8752/home-design.jpg" alt="Chalets">
+          </div>
+          <div class="categoria-body">
+            <h3>Chalets</h3>
+            <p>12 propiedades disponibles</p>
+          </div>
+        </a>
+
+        <a class="categoria-card" href="Casas.html">
+          <div class="categoria-img">
+            <img src="https://www.nichiha.com/uploads/gallery/seo-images/501LesesneExterior-KeenEyeMarketing1-1920px.jpg?t=1628866963" alt="Casas">
+          </div>
+          <div class="categoria-body">
+            <h3>Casas</h3>
+            <p>12 propiedades disponibles</p>
+          </div>
+        </a>
+
+        <a class="categoria-card" href="Obra nueva.html">
+          <div class="categoria-img">
+            <img src="https://images.unsplash.com/photo-1512915922686-57c11dde9b6b?auto=format&fit=crop&w=800&q=80" alt="Obra Nueva">
+          </div>
+          <div class="categoria-body">
+            <h3>Obra Nueva</h3>
+            <p>12 propiedades disponibles</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-block">
+    <div class="container">
+      <div class="intro">
+        <h2>¿Por qué elegir NovaCasa?</h2>
+        <p>Te acompañamos en todo el proceso de compra</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">🔍</div>
+          <h3>Búsqueda personalizada</h3>
+          <p>Filtrado por presupuesto, zona, metros y tipo de vivienda para encontrar exactamente lo que buscas.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📅</div>
+          <h3>Visitas organizadas</h3>
+          <p>Coordinamos agenda, documentación e información del inmueble para que tu visita sea perfecta.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">💰</div>
+          <h3>Asesoramiento hipotecario</h3>
+          <p>Apoyo durante negociación, reserva, arras y firma final hasta completar tu compra.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-wrap">
+    <p>© 2026 NovaCasa.</p>
+    <p>Inicio del proyecto inmobiliario.</p>
+  </div>
+</footer>
+</body>
+</html>
